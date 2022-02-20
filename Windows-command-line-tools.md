@@ -43,6 +43,8 @@
 > * Use MAC address filtering
 > * Use a risk and attack surface management program.
 
+* This is an important reading since it provides us with some windows commands that are important not just for the assignment but to know and utilize in the future. Additionally is talks about the risk and importance of the ports being used when collaborating with other servers.
+
 Cited Source:
 > Https://www.upguard.com/blog/smb-port
 
