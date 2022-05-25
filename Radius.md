@@ -1,0 +1,5 @@
+* Radius is a network protocol in which the client sends an authentication request and the server analyzes the request depending on the enabled features. Once the request is received, the server checks every module to see who can handle the request. The modules look for key attributes and if it doesn't recognize anything it does nothing.
+* At the end of authorize, if nothing checks the Auth-Type the server rejects the request, if it does the server tries to find the attribute in the modules and then another nodule will see if it has a match for that kind of attribute.
+* A request like LDAP will trigger a PAP module that will check a password and add it to the request. In a MSCHAP request, the  MSCHAP module looks for the attribute and sets the Auth-Type to itself, so it runs the authentication, and tries to match the password or nt-hash to the datastore. If there is no match it will reject the request stating that it doesn’t have the information needed to validate, the MSCHAP data might be correct but the server is unaware of that.
+***
+Interesting introduction to authentication.
