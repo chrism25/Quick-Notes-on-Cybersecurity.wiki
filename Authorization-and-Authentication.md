@@ -1,0 +1,17 @@
+* OAuth Allows websites and services to share assets among users.
+* This open-standard authorization protocol or framework(depending on the version) works as a third-party, user-agent, delegating authorization without sharing the initial logon credentials.
+* OAuth was released in 2010 and even though one of its versions has been widely criticized, over the years, it has gained a lot of popularity and it is being implemented for many companies like Facebook, Amazon and Netflix among others.
+* Simply this protocol takes the task to authenticate the user when it goes to the website wanted and tells the website that it is okay to grant access to this user. Also services that require a third party website or service, can gain access from the single logon if both support OAuth.
+* It is important to remark that OAuth authorizes, it doesn’t authenticate. Authentication has to be carried out before the authorization process happens.
+* Once the user logs on a website (https) that works with OAuth, this website sends the  user’s verified identity and the 2nd website or service generates a one time token and one time secret. This data is presented to the authorization provider and the client authorizes a specific transaction at the 1st website, authentication has to be passed before presenting this data. After this the user is given an approved token, to give to the 1st website  which would pass it to the 2nd one to grant access to the content on behalf of the user. 
+* Since it has been widely adopted, coders are making websites OAuth compatible more easily and these websites don’t really need to contain their own authentication system.
+* OpenID uses a similar concept but it works around authentication, making user’s log into the services, in contrast to OAuth that relies on authorization and a website logs on your behalf. It wasn’t very appealing for users but almost 10 years after it fused with OAuth, complementing each other to bring authentication and authorization at the same time.
+* SAML is an older technology that brings authentication and authorization together, however OAuth uses a lighter encoder which makes it friendlier for mobile devices, SAML is mostly used for enterprises applications,
+* The change in version for OAuth 1.0 to 2.0 wasn’t well accepted mostly because it doesn’t directly define or support encryption and client verification among other reasons, so many people decide to remain with the 1.0 version.
+* When using OAuth TLS should be implemented on both  endpoints so the risks are minimized since phishing has happened before by entering credentials on a fake website.
+* Although authentication and authorization are often used interchangeably, it is important to remark on some of the characteristics.
+* Authentication determines if the user is who it claims to be through the validation of credentials, it happens before authorizations, frequently transmits info through an ID token.
+* On the other hand authorization verifies what the user has access to through policies and rules, happens after authentication, it also transmits info through an access token.
+* For these reasons they complement each other well, since protected data won’t be able to be access without proving one’s identity and even if after passing this stage if one is not authorize, the access will be denied.
+***
+Definitely some useful information about how things operate when authorizing and authenticating an user.
